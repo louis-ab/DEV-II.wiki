@@ -1,8 +1,8 @@
 # Outils de surveillance des sites webs: Proposition de cahier des charges
 
 ## Contexte:
-    Mme Durand, souhaite simplifier la surveillance des sites web qu'elle développe et maintient pour plusieurs clients.
-    Ces sites appartiennent à des clients différents et sont sur les serveurs de différents hébergeurs. Il serait donc utile de centraliser leur ## ## Maintenance.
+Mme Durand, souhaite simplifier la surveillance des sites web qu'elle développe et maintient pour plusieurs clients.
+Ces sites appartiennent à des clients différents et sont sur les serveurs de différents hébergeurs. Il serait donc utile de centraliser leur ## ## Maintenance.
 
 ## Le client:
     Mme Géraldine Durand, développeuse web full stack en freelance.
