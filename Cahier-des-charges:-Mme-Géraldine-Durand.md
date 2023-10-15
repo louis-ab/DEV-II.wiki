@@ -15,16 +15,16 @@ Centraliser et fluidifier la surveillance des sites web, pour que ces taches pre
 
 ## Méthodes pour atteindre l'objectif:
 ### Le développement de plusieurs outils:
-* Un dashboard affichant des informations sur chaque site:
+A. Un dashboard affichant des informations sur chaque site:
 > Le dashboard doit permettre de vérifier l'état de tous les sites en un coup d'œil:
 - [haute priorité]   Des informations sur leur état
 - [priorité moyenne] Des informations sur leur performances (délais de réponse du serveur, temps de chargement de la page, etc)
 - [haute priorité]   Des informations supplémentaires si le site n'est pas en état de marche: statut HTTP, nature de l'erreur
 - [priorité moyenne] Tests sur les sites qui peuvent être configurés site par site
 - [priorité basse]   Journalisation des statistiques des sites, pouvant aussi être configurée site par site
-- [priorité moyenne] une application en ligne de commande permettant d'investiguer les sites
+B. [priorité moyenne] une application en ligne de commande permettant d'investiguer les sites
 Elle permet de tester les sites de manière interactive, de manière plus poussée que le dashboard.
-- [priorité basse] un système de notification sur PC pour les problèmes.
+C. [priorité basse] un système de notification sur PC pour les problèmes.
 
 ## Exigences et contraintes:
 La surveillance et les test effectués par les outils ne doivent pas perturber le fonctionnement des sites.
