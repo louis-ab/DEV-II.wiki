@@ -23,10 +23,10 @@ A. Un dashboard affichant des informations sur chaque site:
 - [priorité moyenne] Tests sur les sites qui peuvent être configurés site par site
 - [priorité basse]   Journalisation des statistiques des sites, pouvant aussi être configurée site par site
 
-B. [priorité moyenne] une application en ligne de commande permettant d'investiguer les sites
+B. [priorité moyenne] Une application en ligne de commande permettant d'investiguer les sites
 Elle permet de tester les sites de manière interactive, de manière plus poussée que le dashboard.
 
-C. [priorité basse] un système de notification sur PC pour les problèmes.
+C. [priorité basse] Un système de notification sur PC pour les problèmes.
 
 ## Exigences et contraintes:
 La surveillance et les test effectués par les outils ne doivent pas perturber le fonctionnement des sites.
