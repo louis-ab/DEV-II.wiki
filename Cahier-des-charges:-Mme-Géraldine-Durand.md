@@ -34,6 +34,9 @@ Les outils si-dessus doivent être écrits en Python, pour des raisons de mainte
 
 ## Déroulement et gestion:
 Le développement par l'entreprise xyz dure de un à deux mois.
+
 Envoi d'un rapport hebdomadaire par e-mail, avec éventuellement feedback de Mme Durand.
+
 Avec le deuxième rapport un Minimum Viable Product est envoyé au client. Ce MVP consiste d'une page web statique listant l'état et le statut HTTP de chaque site.
+
 Les différentes fonctionnalités sont développées dans l'ordre indiqué par les priorités.
