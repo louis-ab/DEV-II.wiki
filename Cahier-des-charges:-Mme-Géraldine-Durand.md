@@ -15,8 +15,8 @@ Centraliser et fluidifier la surveillance des sites web, pour que ces taches pre
 
 ## Méthodes pour atteindre l'objectif:
 ### Le développement de plusieurs outils:
-- Un dashboard affichant des informations sur chaque site:
-Le dashboard doit permettre de vérifier l'état de tous les sites en un coup d'œil:
+* Un dashboard affichant des informations sur chaque site:
+> Le dashboard doit permettre de vérifier l'état de tous les sites en un coup d'œil:
 - [haute priorité]   Des informations sur leur état
 - [priorité moyenne] Des informations sur leur performances (délais de réponse du serveur, temps de chargement de la page, etc)
 - [haute priorité]   Des informations supplémentaires si le site n'est pas en état de marche: statut HTTP, nature de l'erreur
