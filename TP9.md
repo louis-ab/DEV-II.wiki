@@ -6,4 +6,7 @@ La classe de tests : https://github.com/louis-ab/DEV-II/blob/main/TP9/fraction_t
 
 Le code coverage : 
 
-![cov2](https://github.com/louis-ab/DEV-II/assets/147056896/e81aabf2-5ee1-4953-af42-733c1fe58225)
+
+![cov2](https://github.com/louis-ab/DEV-II/assets/147056896/2bf65cbe-1f55-46db-a12a-3ba3569023b0)
+
+Les trous dans le coverage sont les setters, et les fonctions __float__ et is_zero, et deux branches de fonctions qui ne sont pas couvertes.
