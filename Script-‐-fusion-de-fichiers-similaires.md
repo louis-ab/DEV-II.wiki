@@ -6,5 +6,4 @@ Le dossier contient deux fichiers nécessaires aux tests unitaires.
 
 Le code coverage est bon pour les méthodes qui n’interagissent pas avec l’utilisateur, mais celles avec des prompts n'ont pas pu être testées.
 
-
 ![cov](https://github.com/louis-ab/DEV-II/assets/147056896/516f8093-2171-4acd-a5dd-e367ae61fda0)
