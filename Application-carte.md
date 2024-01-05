@@ -9,5 +9,7 @@ Des packages de l'application sont créés ici : https://github.com/louis-ab/car
 Le code utilise des décorateurs, fonctions lambda, filter et list comprehension.
 
 Repository : https://github.com/louis-ab/carte
+
 Fichier python : https://github.com/louis-ab/carte/blob/main/carte/carte.py
+
 Vidéo démo : https://github.com/louis-ab/carte/blob/main/demo.mp4
